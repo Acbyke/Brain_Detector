@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# --- VS Code ---
+.vscode/
+.history/
+
+# --- Large Files / Data ---
+# It's usually better to keep datasets and models out of Git 
+# unless you are using Git LFS (Large File Storage)
+Pathology_Dataset/
+*.pth
+*.pt
+*.onnx
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db

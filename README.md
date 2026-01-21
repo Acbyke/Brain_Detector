@@ -29,7 +29,7 @@ others include > the saved onnx model, and the brain_detector ipynb - that conta
 There's also a testing notebook.
 
 **Cloning the Repo**
-git clone [https://github.com/YOUR_USERNAME/brain-pathology-ai.git](https://github.com/YOUR_USERNAME/brain-pathology-ai.git)
+git clone [https://github.com/Acbyke/Brain_Detector.git](https://github.com/Acbyke/Brain_Detector.git)
 cd brain-pathology-ai
 
 ### **video explainer**

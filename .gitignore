@@ -9,6 +9,7 @@ venv/
 .venv/
 pip-log.txt
 pip-delete-this-directory.txt
+*.toml
 
 # --- Streamlit ---
 .streamlit/secrets.toml
@@ -29,3 +30,7 @@ Pathology_Dataset/
 # --- OS Specific ---
 .DS_Store
 Thumbs.db
+
+# models
+*.pth
+*.onnx
